@@ -1,0 +1,4 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+Demand profiles data/csv files/ukpn-data-centre-demand-profiles.csv
